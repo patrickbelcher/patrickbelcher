@@ -8,10 +8,10 @@ Based in Co. Kerry, Ireland.
 
 ## Projects
 
-**[Tobar na Cluas](https://tobarnacluas.ie) ** — a web audio streaming application built from scratch. Node.js / Express back end, a custom JavaScript player with playback state that persists across pages, and media served from a dedicated CDN. Hosted on AWS Lightsail.
+**[Tobar na Cluas](https://tobarnacluas.ie)** — a web audio streaming application built from scratch. Node.js / Express back end, a custom JavaScript player with playback state that persists across pages, and media served from a dedicated CDN. Hosted on AWS Lightsail.
 [Live](https://tobarnacluas.ie) · [Source](https://github.com/patrickbelcher/tobar-na-cluas)
 
-**[Luna Atkins Romero Consulting](https://www.lunaconsulting.ie) ** — a production business site built to accessibility and performance standards most sites skip: semantic markup, a published accessibility statement, an optimised image pipeline, and an independently verified low-carbon page weight. Astro, deployed on Netlify.
+**[Luna Atkins Romero Consulting](https://www.lunaconsulting.ie)** — a production business site built to accessibility and performance standards most sites skip: semantic markup, a published accessibility statement, an optimised image pipeline, and an independently verified low-carbon page weight. Astro, deployed on Netlify.
 [Live](https://www.lunaconsulting.ie) · [Source](https://github.com/luna-atkins-romero/luna-consulting)
 
 ## University Projects
