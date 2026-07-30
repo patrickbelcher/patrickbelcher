@@ -2,7 +2,7 @@
 
 15+ years working with complex technical systems — electronics, pro-audio and networked AV — followed by a First Class Honours qualification in software development. 
 
-I've recently built a Node.js audio application and an accessibility-focused website, and I'm most interested in the software that sits close to real systems and people: interfaces, integrations, control.
+I've recently built a Node.js audio application and an accessibility-focused website, and I'm most interested in the software that sits close to people and real systems: interfaces, integrations, control.
 
 Based in Co. Kerry, Ireland.
 
@@ -20,7 +20,7 @@ Based in Co. Kerry, Ireland.
 
 * **Text Simplifier** – Java NLP tool using word embeddings and cosine similarity to simplify text.  
 
-*(Both hosted in private repositories — available on request.)*
+*(Both hosted in private repositories due to plagiarism considerations — readily available on request.)*
 
 ## Working with
 
