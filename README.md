@@ -24,7 +24,7 @@ Based in Co. Kerry, Ireland.
 
 ## Working with
 
-`JavaScript` · `TypeScript` · `Node.js` · `Express` · `Astro` · `Angular` · `Java` · `HTML/CSS` · `REST APIs` · `SQL` · `Git`
+`JavaScript` · `TypeScript` · `Node.js` · `Express` · `Astro` · `Angular` · `Java` · `HTML/CSS` · `REST APIs` · `SQL` · `Git` . `PowerShell`
 
 Currently learning **React** and the **Power Apps Component Framework**.
 
